@@ -1,0 +1,54 @@
+name: security-news-bot
+
+on:
+  schedule:
+    # 30분마다 실행 (GitHub 예약 실행은 UTC 기준이며, 몰리는 정각을 피해 7분·37분에 실행)
+    - cron: "7,37 * * * *"
+  workflow_dispatch: {}   # Actions 탭에서 수동 실행
+
+permissions:
+  contents: write   # state/seen.json 커밋용
+
+concurrency:
+  group: security-news-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: security-news-bot   # bot.py가 있는 폴더
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: security-news-bot/requirements.txt
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Run bot
+        env:
+          DISCORD_WEBHOOK_KR: ${{ secrets.DISCORD_WEBHOOK_KR }}           # 국내 뉴스 채널
+          DISCORD_WEBHOOK_GLOBAL: ${{ secrets.DISCORD_WEBHOOK_GLOBAL }}   # 해외 뉴스 채널
+        run: python bot.py
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f state/seen.json ] || exit 0
+          git add state/seen.json
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "chore: update seen state"
+            git pull --rebase
+            git push
+          fi

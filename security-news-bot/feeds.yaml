@@ -1,0 +1,127 @@
+# 보안 뉴스 봇 설정
+# 피드를 추가하거나 빼려면 feeds 목록만 고치면 됩니다.
+
+settings:
+  # 처음 보는 피드는 지금까지 올라온 글을 "본 것"으로만 표시하고, 최신 글 몇 개만 보냅니다.
+  # (0이면 처음 실행 때는 아무것도 보내지 않음 → 이후 새로 올라오는 글부터 전송)
+  first_run_send: 3
+
+  # 한 번 실행할 때 피드마다 보낼 최대 글 수 (넘치는 글은 본 것으로 처리하고 건너뜀)
+  max_items_per_feed: 10
+
+  # Discord 메시지에 넣을 요약 길이(글자 수)
+  summary_length: 200
+
+  # 제목에 이 단어가 있으면 앞에 🚨 표시 (대소문자 무시)
+  highlight_keywords:
+    - 제로데이
+    - zero-day
+    - 0-day
+    - 긴급
+    - 랜섬웨어
+    - ransomware
+    - actively exploited
+    - 악용
+    - RCE
+    - 원격 코드 실행
+
+  # 피드마다 기억해 둘 "이미 보낸 글" 수
+  state_keep_per_feed: 1000
+
+# webhook_env: 보낼 채널의 웹훅이 담긴 환경변수(Secret) 이름
+#   DISCORD_WEBHOOK_KR = 국내 채널 / DISCORD_WEBHOOK_GLOBAL = 해외 채널
+# 새 피드를 추가할 때도 둘 중 하나를 꼭 적으세요.
+feeds:
+  # ── 국내 ──────────────────────────────────────────
+  - name: 보안뉴스
+    url: https://www.boannews.com/rss/allArticle.xml
+    color: "#1F6FEB"
+    webhook_env: DISCORD_WEBHOOK_KR
+    # 섹션별 피드도 있습니다 (https://www.boannews.com/rssIndex.html)
+    #   사건·사고 S1N2 / 공공·정책 S1N3 / 비즈니스 S1N4 / IT·과학 S1N6 / 오피니언 S1N7
+
+  - name: GeekNews
+    url: https://news.hada.io/rss/news
+    color: "#7C3AED"
+    webhook_env: DISCORD_WEBHOOK_KR
+    # GeekNews는 일반 IT 뉴스라서 보안 관련 글만 골라 보냅니다.
+    keyword_scope: title          # title: 제목만 검사 / all: 제목+요약 검사
+    include_keywords:
+      - 보안
+      - 취약점
+      - 해킹
+      - 해커
+      - 랜섬웨어
+      - 악성
+      - 유출
+      - 침해
+      - 피싱
+      - 백도어
+      - 공급망 공격
+      - 제로데이
+      - 익스플로잇
+      - 패스키
+      - 암호화
+      - 인증 우회
+      - CVE-
+      - security
+      - vulnerab
+      - exploit
+      - malware
+      - breach
+      - backdoor
+      - phishing
+      - supply chain attack
+      - zero-day
+      - CTF
+
+  - name: 데일리시큐
+    url: https://www.dailysecu.com/rss/allArticle.xml
+    color: "#059669"
+    webhook_env: DISCORD_WEBHOOK_KR
+
+  - name: ASEC (안랩 보안 블로그)
+    url: https://asec.ahnlab.com/ko/feed/
+    color: "#2563EB"
+    webhook_env: DISCORD_WEBHOOK_KR
+
+  - name: KISA 공지사항
+    url: https://kisa.or.kr/rss/401
+    color: "#0EA5E9"
+    webhook_env: DISCORD_WEBHOOK_KR
+
+  - name: KISA 보도자료
+    url: https://kisa.or.kr/rss/402
+    color: "#38BDF8"
+    webhook_env: DISCORD_WEBHOOK_KR
+
+  # ── 해외 ──────────────────────────────────────────
+  - name: BleepingComputer
+    url: https://www.bleepingcomputer.com/feed/
+    color: "#F97316"
+    webhook_env: DISCORD_WEBHOOK_GLOBAL
+
+  - name: The Hacker News
+    url: https://feeds.feedburner.com/TheHackersNews
+    color: "#EF4444"
+    webhook_env: DISCORD_WEBHOOK_GLOBAL
+
+  # ── 실제 악용 중인 취약점 (CISA KEV, JSON) ────────────
+  - name: CISA KEV
+    type: cisa_kev
+    url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+    color: "#DC2626"
+    webhook_env: DISCORD_WEBHOOK_GLOBAL
+
+  # ── 필요하면 주석을 풀어서 추가 ────────────────────────
+  # - name: Palo Alto Networks 보안 권고
+  #   url: https://security.paloaltonetworks.com/rss.xml
+  #   color: "#FA582D"
+  #   webhook_env: DISCORD_WEBHOOK_GLOBAL
+  # - name: Fortinet PSIRT
+  #   url: https://filestore.fortinet.com/fortiguard/rss/ir.xml
+  #   color: "#EE3124"
+  #   webhook_env: DISCORD_WEBHOOK_GLOBAL
+  # - name: 보안뉴스 사건·사고
+  #   url: https://www.boannews.com/rss/S1N2.xml
+  #   webhook_env: DISCORD_WEBHOOK_KR
