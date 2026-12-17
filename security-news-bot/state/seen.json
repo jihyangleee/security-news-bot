@@ -1,5 +1,7 @@
 {
  "https://asec.ahnlab.com/ko/feed/": [
+  "https://asec.ahnlab.com/97157",
+  "https://asec.ahnlab.com/97174",
   "https://asec.ahnlab.com/97143",
   "https://asec.ahnlab.com/97150",
   "https://asec.ahnlab.com/97152",
@@ -19,8 +21,8 @@
   "https://asec.ahnlab.com/96685",
   "https://asec.ahnlab.com/96689",
   "https://asec.ahnlab.com/96697",
-  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96623",
+  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96579",
   "https://asec.ahnlab.com/96578",
   "https://asec.ahnlab.com/96572",
@@ -38,6 +40,12 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+  "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+  "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
   "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
   "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
   "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
@@ -138,6 +146,12 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39160",
+  "https://news.hada.io/topic?id=39159",
+  "https://news.hada.io/topic?id=39157",
+  "https://news.hada.io/topic?id=39156",
+  "https://news.hada.io/topic?id=39155",
+  "https://news.hada.io/topic?id=39154",
   "https://news.hada.io/topic?id=39152",
   "https://news.hada.io/topic?id=39150",
   "https://news.hada.io/topic?id=39149",
@@ -239,6 +253,7 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices",
   "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
   "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers",
   "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details",
@@ -285,6 +300,19 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148056",
+  "https://www.boannews.com/news/articleView.html?idxno=148074",
+  "https://www.boannews.com/news/articleView.html?idxno=148076",
+  "https://www.boannews.com/news/articleView.html?idxno=148075",
+  "https://www.boannews.com/news/articleView.html?idxno=148073",
+  "https://www.boannews.com/news/articleView.html?idxno=148072",
+  "https://www.boannews.com/news/articleView.html?idxno=148071",
+  "https://www.boannews.com/news/articleView.html?idxno=148059",
+  "https://www.boannews.com/news/articleView.html?idxno=148070",
+  "https://www.boannews.com/news/articleView.html?idxno=148067",
+  "https://www.boannews.com/news/articleView.html?idxno=148068",
+  "https://www.boannews.com/news/articleView.html?idxno=148060",
+  "https://www.boannews.com/news/articleView.html?idxno=148055",
   "https://www.boannews.com/news/articleView.html?idxno=148065",
   "https://www.boannews.com/news/articleView.html?idxno=148054",
   "https://www.boannews.com/news/articleView.html?idxno=148066",
@@ -2248,6 +2276,24 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210316",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210315",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210314",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210313",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210312",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210311",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210310",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210309",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210308",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210307",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210306",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210305",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210304",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210303",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210302",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210301",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210300",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210299",
   "https://www.dailysecu.com/news/articleView.html?idxno=210298",
   "https://www.dailysecu.com/news/articleView.html?idxno=210297",
   "https://www.dailysecu.com/news/articleView.html?idxno=210296",
