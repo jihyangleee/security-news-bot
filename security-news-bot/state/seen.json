@@ -125,6 +125,7 @@
   "http://www.kisa.or.kr/401/form?postSeq=3809"
  ],
  "https://kisa.or.kr/rss/402": [
+  "http://www.kisa.or.kr/402/form?postSeq=2668",
   "http://www.kisa.or.kr/402/form?postSeq=2667",
   "http://www.kisa.or.kr/402/form?postSeq=2666",
   "http://www.kisa.or.kr/402/form?postSeq=2665",
@@ -137,6 +138,13 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39152",
+  "https://news.hada.io/topic?id=39150",
+  "https://news.hada.io/topic?id=39149",
+  "https://news.hada.io/topic?id=39148",
+  "https://news.hada.io/topic?id=39147",
+  "https://news.hada.io/topic?id=39146",
+  "https://news.hada.io/topic?id=39145",
   "https://news.hada.io/topic?id=39142",
   "https://news.hada.io/topic?id=39141",
   "https://news.hada.io/topic?id=39140",
@@ -231,6 +239,7 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
   "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers",
   "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details",
   "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident",
@@ -276,6 +285,15 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148065",
+  "https://www.boannews.com/news/articleView.html?idxno=148054",
+  "https://www.boannews.com/news/articleView.html?idxno=148066",
+  "https://www.boannews.com/news/articleView.html?idxno=148063",
+  "https://www.boannews.com/news/articleView.html?idxno=148064",
+  "https://www.boannews.com/news/articleView.html?idxno=148062",
+  "https://www.boannews.com/news/articleView.html?idxno=148053",
+  "https://www.boannews.com/news/articleView.html?idxno=148061",
+  "https://www.boannews.com/news/articleView.html?idxno=148052",
   "https://www.boannews.com/news/articleView.html?idxno=148029",
   "https://www.boannews.com/news/articleView.html?idxno=148030",
   "https://www.boannews.com/news/articleView.html?idxno=148049",
@@ -2230,6 +2248,14 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210298",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210297",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210296",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210295",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210292",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210291",
   "https://www.dailysecu.com/news/articleView.html?idxno=210290",
   "https://www.dailysecu.com/news/articleView.html?idxno=210289",
   "https://www.dailysecu.com/news/articleView.html?idxno=210287",
