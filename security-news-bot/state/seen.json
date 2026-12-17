@@ -40,6 +40,8 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
   "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
   "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
   "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
@@ -156,6 +158,15 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39191",
+  "https://news.hada.io/topic?id=39190",
+  "https://news.hada.io/topic?id=39189",
+  "https://news.hada.io/topic?id=39188",
+  "https://news.hada.io/topic?id=39187",
+  "https://news.hada.io/topic?id=39186",
+  "https://news.hada.io/topic?id=39185",
+  "https://news.hada.io/topic?id=39184",
+  "https://news.hada.io/topic?id=39183",
   "https://news.hada.io/topic?id=39181",
   "https://news.hada.io/topic?id=39180",
   "https://news.hada.io/topic?id=39179",
@@ -277,6 +288,9 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data",
+  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups",
+  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims",
   "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php",
   "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy",
   "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware",
@@ -455,6 +469,9 @@
   "https://www.boannews.com/news/articleView.html?idxno=147950"
  ],
  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-154269",
+  "CVE-2026-151754",
+  "CVE-2026-133146",
   "CVE-2026-86934",
   "CVE-2026-58073",
   "CVE-2026-58072",
