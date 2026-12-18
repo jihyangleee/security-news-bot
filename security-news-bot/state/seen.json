@@ -145,6 +145,7 @@
   "http://www.kisa.or.kr/401/form?postSeq=3809"
  ],
  "https://kisa.or.kr/rss/402": [
+  "http://www.kisa.or.kr/402/form?postSeq=2669",
   "http://www.kisa.or.kr/402/form?postSeq=2668",
   "http://www.kisa.or.kr/402/form?postSeq=2667",
   "http://www.kisa.or.kr/402/form?postSeq=2666",
@@ -158,6 +159,8 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39193",
+  "https://news.hada.io/topic?id=39192",
   "https://news.hada.io/topic?id=39191",
   "https://news.hada.io/topic?id=39190",
   "https://news.hada.io/topic?id=39189",
@@ -2324,6 +2327,9 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210336",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210335",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210334",
   "https://www.dailysecu.com/news/articleView.html?idxno=210333",
   "https://www.dailysecu.com/news/articleView.html?idxno=210332",
   "https://www.dailysecu.com/news/articleView.html?idxno=210331",
