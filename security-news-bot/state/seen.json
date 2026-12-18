@@ -41,6 +41,8 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
   "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
   "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
   "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
@@ -170,6 +172,21 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39256",
+  "https://news.hada.io/topic?id=39255",
+  "https://news.hada.io/topic?id=39254",
+  "https://news.hada.io/topic?id=39253",
+  "https://news.hada.io/topic?id=39252",
+  "https://news.hada.io/topic?id=39251",
+  "https://news.hada.io/topic?id=39250",
+  "https://news.hada.io/topic?id=39248",
+  "https://news.hada.io/topic?id=39247",
+  "https://news.hada.io/topic?id=39246",
+  "https://news.hada.io/topic?id=39245",
+  "https://news.hada.io/topic?id=39244",
+  "https://news.hada.io/topic?id=39243",
+  "https://news.hada.io/topic?id=39242",
+  "https://news.hada.io/topic?id=39241",
   "https://news.hada.io/topic?id=39240",
   "https://news.hada.io/topic?id=39239",
   "https://news.hada.io/topic?id=39238",
@@ -336,6 +353,9 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat",
+  "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales",
+  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site",
   "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk",
   "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks",
   "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees",
@@ -547,6 +567,16 @@
   "https://www.boannews.com/news/articleView.html?idxno=147950"
  ],
  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-155117",
+  "CVE-2026-155112",
+  "CVE-2026-155111",
+  "CVE-2026-152079",
+  "CVE-2026-152070",
+  "CVE-2026-146888",
+  "CVE-2026-146879",
+  "CVE-2026-146868",
+  "CVE-2026-146859",
+  "CVE-2026-146857",
   "CVE-2026-154269",
   "CVE-2026-151754",
   "CVE-2026-133146",
@@ -586,8 +616,6 @@
   "CVE-2026-142748",
   "CVE-2026-131530",
   "CVE-2026-145693",
-  "CVE-2026-80326",
-  "CVE-2026-80325",
   "CVE-2026-139934",
   "CVE-2026-87887",
   "CVE-2026-61500",
@@ -2402,6 +2430,7 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210356",
   "https://www.dailysecu.com/news/articleView.html?idxno=210355",
   "https://www.dailysecu.com/news/articleView.html?idxno=210354",
   "https://www.dailysecu.com/news/articleView.html?idxno=210353",
