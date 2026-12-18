@@ -41,6 +41,10 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
   "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
   "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
   "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
@@ -163,6 +167,19 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39225",
+  "https://news.hada.io/topic?id=39224",
+  "https://news.hada.io/topic?id=39223",
+  "https://news.hada.io/topic?id=39221",
+  "https://news.hada.io/topic?id=39219",
+  "https://news.hada.io/topic?id=39218",
+  "https://news.hada.io/topic?id=39217",
+  "https://news.hada.io/topic?id=39216",
+  "https://news.hada.io/topic?id=39215",
+  "https://news.hada.io/topic?id=39214",
+  "https://news.hada.io/topic?id=39213",
+  "https://news.hada.io/topic?id=39211",
+  "https://news.hada.io/topic?id=39210",
   "https://news.hada.io/topic?id=39206",
   "https://news.hada.io/topic?id=39203",
   "https://news.hada.io/topic?id=39201",
@@ -305,6 +322,10 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks",
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees",
+  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview",
   "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data",
   "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups",
   "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims",
@@ -362,7 +383,16 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148108",
+  "https://www.boannews.com/news/articleView.html?idxno=148106",
+  "https://www.boannews.com/news/articleView.html?idxno=148083",
+  "https://www.boannews.com/news/articleView.html?idxno=148107",
+  "https://www.boannews.com/news/articleView.html?idxno=148090",
+  "https://www.boannews.com/news/articleView.html?idxno=148102",
+  "https://www.boannews.com/news/articleView.html?idxno=148103",
+  "https://www.boannews.com/news/articleView.html?idxno=148101",
   "https://www.boannews.com/news/articleView.html?idxno=148105",
+  "https://www.boannews.com/news/articleView.html?idxno=148104",
   "https://www.boannews.com/news/articleView.html?idxno=148081",
   "https://www.boannews.com/news/articleView.html?idxno=148078",
   "https://www.boannews.com/news/articleView.html?idxno=148097",
@@ -2356,6 +2386,11 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210355",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210354",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210353",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210352",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210351",
   "https://www.dailysecu.com/news/articleView.html?idxno=210350",
   "https://www.dailysecu.com/news/articleView.html?idxno=210349",
   "https://www.dailysecu.com/news/articleView.html?idxno=210348",
