@@ -172,6 +172,26 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39292",
+  "https://news.hada.io/topic?id=39291",
+  "https://news.hada.io/topic?id=39290",
+  "https://news.hada.io/topic?id=39289",
+  "https://news.hada.io/topic?id=39286",
+  "https://news.hada.io/topic?id=39285",
+  "https://news.hada.io/topic?id=39284",
+  "https://news.hada.io/topic?id=39283",
+  "https://news.hada.io/topic?id=39282",
+  "https://news.hada.io/topic?id=39281",
+  "https://news.hada.io/topic?id=39280",
+  "https://news.hada.io/topic?id=39279",
+  "https://news.hada.io/topic?id=39278",
+  "https://news.hada.io/topic?id=39277",
+  "https://news.hada.io/topic?id=39276",
+  "https://news.hada.io/topic?id=39275",
+  "https://news.hada.io/topic?id=39274",
+  "https://news.hada.io/topic?id=39270",
+  "https://news.hada.io/topic?id=39269",
+  "https://news.hada.io/topic?id=39268",
   "https://news.hada.io/topic?id=39256",
   "https://news.hada.io/topic?id=39255",
   "https://news.hada.io/topic?id=39254",
@@ -353,6 +373,7 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
   "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat",
   "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales",
   "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site",
@@ -418,6 +439,10 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148111",
+  "https://www.boannews.com/news/articleView.html?idxno=148043",
+  "https://www.boannews.com/news/articleView.html?idxno=148079",
+  "https://www.boannews.com/news/articleView.html?idxno=148087",
   "https://www.boannews.com/news/articleView.html?idxno=148110",
   "https://www.boannews.com/news/articleView.html?idxno=148108",
   "https://www.boannews.com/news/articleView.html?idxno=148106",
@@ -2430,6 +2455,11 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210361",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210360",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210359",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210358",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210357",
   "https://www.dailysecu.com/news/articleView.html?idxno=210356",
   "https://www.dailysecu.com/news/articleView.html?idxno=210355",
   "https://www.dailysecu.com/news/articleView.html?idxno=210354",
