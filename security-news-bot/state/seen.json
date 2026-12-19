@@ -175,6 +175,17 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39312",
+  "https://news.hada.io/topic?id=39311",
+  "https://news.hada.io/topic?id=39310",
+  "https://news.hada.io/topic?id=39309",
+  "https://news.hada.io/topic?id=39308",
+  "https://news.hada.io/topic?id=39307",
+  "https://news.hada.io/topic?id=39306",
+  "https://news.hada.io/topic?id=39305",
+  "https://news.hada.io/topic?id=39304",
+  "https://news.hada.io/topic?id=39303",
+  "https://news.hada.io/topic?id=39302",
   "https://news.hada.io/topic?id=39301",
   "https://news.hada.io/topic?id=39300",
   "https://news.hada.io/topic?id=39299",
@@ -384,6 +395,8 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+  "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
   "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
   "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat",
   "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales",
@@ -2468,6 +2481,11 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210372",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210371",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210370",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210369",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210368",
   "https://www.dailysecu.com/news/articleView.html?idxno=210367",
   "https://www.dailysecu.com/news/articleView.html?idxno=210366",
   "https://www.dailysecu.com/news/articleView.html?idxno=210365",
