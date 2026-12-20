@@ -175,6 +175,16 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39366",
+  "https://news.hada.io/topic?id=39365",
+  "https://news.hada.io/topic?id=39364",
+  "https://news.hada.io/topic?id=39363",
+  "https://news.hada.io/topic?id=39362",
+  "https://news.hada.io/topic?id=39361",
+  "https://news.hada.io/topic?id=39360",
+  "https://news.hada.io/topic?id=39359",
+  "https://news.hada.io/topic?id=39358",
+  "https://news.hada.io/topic?id=39357",
   "https://news.hada.io/topic?id=39356",
   "https://news.hada.io/topic?id=39355",
   "https://news.hada.io/topic?id=39354",
@@ -433,6 +443,7 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector",
   "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
   "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
   "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
