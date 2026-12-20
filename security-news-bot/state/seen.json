@@ -22,8 +22,8 @@
   "https://asec.ahnlab.com/96685",
   "https://asec.ahnlab.com/96689",
   "https://asec.ahnlab.com/96697",
-  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96623",
+  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96579",
   "https://asec.ahnlab.com/96578",
   "https://asec.ahnlab.com/96572",
@@ -175,6 +175,12 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39342",
+  "https://news.hada.io/topic?id=39341",
+  "https://news.hada.io/topic?id=39340",
+  "https://news.hada.io/topic?id=39339",
+  "https://news.hada.io/topic?id=39338",
+  "https://news.hada.io/topic?id=39336",
   "https://news.hada.io/topic?id=39335",
   "https://news.hada.io/topic?id=39334",
   "https://news.hada.io/topic?id=39333",
@@ -485,6 +491,10 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148115",
+  "https://www.boannews.com/news/articleView.html?idxno=148085",
+  "https://www.boannews.com/news/articleView.html?idxno=148114",
+  "https://www.boannews.com/news/articleView.html?idxno=148113",
   "https://www.boannews.com/news/articleView.html?idxno=148112",
   "https://www.boannews.com/news/articleView.html?idxno=148080",
   "https://www.boannews.com/news/articleView.html?idxno=148111",
@@ -2503,6 +2513,18 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210384",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210383",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210382",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210381",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210380",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210379",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210378",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210377",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210376",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210375",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210374",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210373",
   "https://www.dailysecu.com/news/articleView.html?idxno=210372",
   "https://www.dailysecu.com/news/articleView.html?idxno=210371",
   "https://www.dailysecu.com/news/articleView.html?idxno=210370",
