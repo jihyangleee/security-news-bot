@@ -22,8 +22,8 @@
   "https://asec.ahnlab.com/96685",
   "https://asec.ahnlab.com/96689",
   "https://asec.ahnlab.com/96697",
-  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96623",
+  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96579",
   "https://asec.ahnlab.com/96578",
   "https://asec.ahnlab.com/96572",
@@ -161,6 +161,7 @@
   "http://www.kisa.or.kr/401/form?postSeq=3809"
  ],
  "https://kisa.or.kr/rss/402": [
+  "http://www.kisa.or.kr/402/form?postSeq=2670",
   "http://www.kisa.or.kr/402/form?postSeq=2669",
   "http://www.kisa.or.kr/402/form?postSeq=2668",
   "http://www.kisa.or.kr/402/form?postSeq=2667",
@@ -175,6 +176,24 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39396",
+  "https://news.hada.io/topic?id=39394",
+  "https://news.hada.io/topic?id=39392",
+  "https://news.hada.io/topic?id=39390",
+  "https://news.hada.io/topic?id=39388",
+  "https://news.hada.io/topic?id=39387",
+  "https://news.hada.io/topic?id=39386",
+  "https://news.hada.io/topic?id=39385",
+  "https://news.hada.io/topic?id=39384",
+  "https://news.hada.io/topic?id=39383",
+  "https://news.hada.io/topic?id=39382",
+  "https://news.hada.io/topic?id=39381",
+  "https://news.hada.io/topic?id=39380",
+  "https://news.hada.io/topic?id=39379",
+  "https://news.hada.io/topic?id=39378",
+  "https://news.hada.io/topic?id=39377",
+  "https://news.hada.io/topic?id=39376",
+  "https://news.hada.io/topic?id=39375",
   "https://news.hada.io/topic?id=39374",
   "https://news.hada.io/topic?id=39373",
   "https://news.hada.io/topic?id=39372",
@@ -518,6 +537,8 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148116",
+  "https://www.boannews.com/news/articleView.html?idxno=148109",
   "https://www.boannews.com/news/articleView.html?idxno=148118",
   "https://www.boannews.com/news/articleView.html?idxno=148117",
   "https://www.boannews.com/news/articleView.html?idxno=148115",
@@ -2542,6 +2563,8 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210386",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210385",
   "https://www.dailysecu.com/news/articleView.html?idxno=210384",
   "https://www.dailysecu.com/news/articleView.html?idxno=210383",
   "https://www.dailysecu.com/news/articleView.html?idxno=210382",
