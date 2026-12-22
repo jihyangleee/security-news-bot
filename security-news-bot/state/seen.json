@@ -42,6 +42,9 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+  "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+  "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
   "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
   "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
   "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
@@ -192,6 +195,17 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39511",
+  "https://news.hada.io/topic?id=39509",
+  "https://news.hada.io/topic?id=39508",
+  "https://news.hada.io/topic?id=39507",
+  "https://news.hada.io/topic?id=39505",
+  "https://news.hada.io/topic?id=39504",
+  "https://news.hada.io/topic?id=39503",
+  "https://news.hada.io/topic?id=39501",
+  "https://news.hada.io/topic?id=39497",
+  "https://news.hada.io/topic?id=39496",
+  "https://news.hada.io/topic?id=39494",
   "https://news.hada.io/topic?id=39492",
   "https://news.hada.io/topic?id=39491",
   "https://news.hada.io/topic?id=39490",
@@ -556,6 +570,11 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft",
+  "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison",
+  "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack",
+  "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks",
+  "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation",
   "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
   "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding",
   "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies",
@@ -635,6 +654,9 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148181",
+  "https://www.boannews.com/news/articleView.html?idxno=148179",
+  "https://www.boannews.com/news/articleView.html?idxno=148167",
   "https://www.boannews.com/news/articleView.html?idxno=148175",
   "https://www.boannews.com/news/articleView.html?idxno=148178",
   "https://www.boannews.com/news/articleView.html?idxno=148174",
@@ -2701,6 +2723,12 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210445",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210444",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210443",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210442",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210441",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210440",
   "https://www.dailysecu.com/news/articleView.html?idxno=210439",
   "https://www.dailysecu.com/news/articleView.html?idxno=210438",
   "https://www.dailysecu.com/news/articleView.html?idxno=210437",
