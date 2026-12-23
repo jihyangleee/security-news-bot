@@ -43,6 +43,14 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+  "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+  "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+  "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+  "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+  "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
   "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
   "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
   "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
@@ -201,6 +209,17 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39567",
+  "https://news.hada.io/topic?id=39566",
+  "https://news.hada.io/topic?id=39565",
+  "https://news.hada.io/topic?id=39564",
+  "https://news.hada.io/topic?id=39562",
+  "https://news.hada.io/topic?id=39561",
+  "https://news.hada.io/topic?id=39559",
+  "https://news.hada.io/topic?id=39558",
+  "https://news.hada.io/topic?id=39556",
+  "https://news.hada.io/topic?id=39555",
+  "https://news.hada.io/topic?id=39554",
   "https://news.hada.io/topic?id=39551",
   "https://news.hada.io/topic?id=39548",
   "https://news.hada.io/topic?id=39547",
@@ -610,6 +629,10 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks",
+  "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users",
+  "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info",
+  "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
   "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist",
   "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records",
   "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data",
@@ -2790,6 +2813,8 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210470",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210469",
   "https://www.dailysecu.com/news/articleView.html?idxno=210468",
   "https://www.dailysecu.com/news/articleView.html?idxno=210467",
   "https://www.dailysecu.com/news/articleView.html?idxno=210466",
