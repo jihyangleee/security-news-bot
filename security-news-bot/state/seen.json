@@ -24,8 +24,8 @@
   "https://asec.ahnlab.com/96685",
   "https://asec.ahnlab.com/96689",
   "https://asec.ahnlab.com/96697",
-  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96623",
+  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96579",
   "https://asec.ahnlab.com/96578",
   "https://asec.ahnlab.com/96572",
@@ -43,6 +43,9 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+  "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+  "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
   "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
   "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
   "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
@@ -209,6 +212,18 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39579",
+  "https://news.hada.io/topic?id=39578",
+  "https://news.hada.io/topic?id=39577",
+  "https://news.hada.io/topic?id=39576",
+  "https://news.hada.io/topic?id=39575",
+  "https://news.hada.io/topic?id=39574",
+  "https://news.hada.io/topic?id=39573",
+  "https://news.hada.io/topic?id=39572",
+  "https://news.hada.io/topic?id=39571",
+  "https://news.hada.io/topic?id=39570",
+  "https://news.hada.io/topic?id=39569",
+  "https://news.hada.io/topic?id=39568",
   "https://news.hada.io/topic?id=39567",
   "https://news.hada.io/topic?id=39566",
   "https://news.hada.io/topic?id=39565",
@@ -629,6 +644,10 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
+  "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers",
+  "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems",
+  "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards",
   "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks",
   "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users",
   "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info",
@@ -948,6 +967,10 @@
   "https://www.boannews.com/news/articleView.html?idxno=147950"
  ],
  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-156442",
+  "CVE-2026-156441",
+  "CVE-2026-144980",
+  "CVE-2026-125615",
   "CVE-2026-145459",
   "CVE-2026-138442",
   "CVE-2026-155117",
