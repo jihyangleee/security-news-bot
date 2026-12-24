@@ -43,6 +43,10 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+  "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+  "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+  "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
   "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
   "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
   "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
@@ -215,6 +219,20 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39637",
+  "https://news.hada.io/topic?id=39636",
+  "https://news.hada.io/topic?id=39635",
+  "https://news.hada.io/topic?id=39634",
+  "https://news.hada.io/topic?id=39633",
+  "https://news.hada.io/topic?id=39631",
+  "https://news.hada.io/topic?id=39630",
+  "https://news.hada.io/topic?id=39629",
+  "https://news.hada.io/topic?id=39628",
+  "https://news.hada.io/topic?id=39627",
+  "https://news.hada.io/topic?id=39626",
+  "https://news.hada.io/topic?id=39625",
+  "https://news.hada.io/topic?id=39624",
+  "https://news.hada.io/topic?id=39623",
   "https://news.hada.io/topic?id=39622",
   "https://news.hada.io/topic?id=39621",
   "https://news.hada.io/topic?id=39618",
@@ -677,6 +695,10 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
+  "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+  "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
+  "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
   "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
   "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers",
   "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems",
@@ -2892,6 +2914,9 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210490",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210489",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210488",
   "https://www.dailysecu.com/news/articleView.html?idxno=210487",
   "https://www.dailysecu.com/news/articleView.html?idxno=210486",
   "https://www.dailysecu.com/news/articleView.html?idxno=210485",
