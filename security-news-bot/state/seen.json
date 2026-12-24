@@ -43,6 +43,7 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
   "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
   "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
   "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
@@ -219,6 +220,12 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39643",
+  "https://news.hada.io/topic?id=39642",
+  "https://news.hada.io/topic?id=39641",
+  "https://news.hada.io/topic?id=39640",
+  "https://news.hada.io/topic?id=39639",
+  "https://news.hada.io/topic?id=39638",
   "https://news.hada.io/topic?id=39637",
   "https://news.hada.io/topic?id=39636",
   "https://news.hada.io/topic?id=39635",
@@ -695,6 +702,7 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
   "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
   "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
   "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
@@ -2914,6 +2922,10 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210494",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210493",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210492",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210491",
   "https://www.dailysecu.com/news/articleView.html?idxno=210490",
   "https://www.dailysecu.com/news/articleView.html?idxno=210489",
   "https://www.dailysecu.com/news/articleView.html?idxno=210488",
