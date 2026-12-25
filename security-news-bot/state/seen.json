@@ -43,6 +43,8 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+  "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
   "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
   "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
   "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
@@ -223,6 +225,26 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39691",
+  "https://news.hada.io/topic?id=39690",
+  "https://news.hada.io/topic?id=39689",
+  "https://news.hada.io/topic?id=39688",
+  "https://news.hada.io/topic?id=39687",
+  "https://news.hada.io/topic?id=39686",
+  "https://news.hada.io/topic?id=39685",
+  "https://news.hada.io/topic?id=39684",
+  "https://news.hada.io/topic?id=39683",
+  "https://news.hada.io/topic?id=39682",
+  "https://news.hada.io/topic?id=39681",
+  "https://news.hada.io/topic?id=39679",
+  "https://news.hada.io/topic?id=39678",
+  "https://news.hada.io/topic?id=39677",
+  "https://news.hada.io/topic?id=39676",
+  "https://news.hada.io/topic?id=39674",
+  "https://news.hada.io/topic?id=39673",
+  "https://news.hada.io/topic?id=39672",
+  "https://news.hada.io/topic?id=39671",
+  "https://news.hada.io/topic?id=39670",
   "https://news.hada.io/topic?id=39668",
   "https://news.hada.io/topic?id=39667",
   "https://news.hada.io/topic?id=39666",
@@ -727,6 +749,7 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
   "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
   "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
   "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
@@ -829,6 +852,8 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148245",
+  "https://www.boannews.com/news/articleView.html?idxno=148213",
   "https://www.boannews.com/news/articleView.html?idxno=148244",
   "https://www.boannews.com/news/articleView.html?idxno=148243",
   "https://www.boannews.com/news/articleView.html?idxno=148242",
