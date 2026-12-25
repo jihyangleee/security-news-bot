@@ -43,6 +43,9 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
   "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
   "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
   "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
@@ -225,6 +228,14 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39699",
+  "https://news.hada.io/topic?id=39698",
+  "https://news.hada.io/topic?id=39697",
+  "https://news.hada.io/topic?id=39696",
+  "https://news.hada.io/topic?id=39695",
+  "https://news.hada.io/topic?id=39694",
+  "https://news.hada.io/topic?id=39693",
+  "https://news.hada.io/topic?id=39692",
   "https://news.hada.io/topic?id=39691",
   "https://news.hada.io/topic?id=39690",
   "https://news.hada.io/topic?id=39689",
