@@ -24,8 +24,8 @@
   "https://asec.ahnlab.com/96685",
   "https://asec.ahnlab.com/96689",
   "https://asec.ahnlab.com/96697",
-  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96623",
+  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96579",
   "https://asec.ahnlab.com/96578",
   "https://asec.ahnlab.com/96572",
@@ -43,6 +43,7 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
   "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
   "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
   "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -230,6 +231,14 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39738",
+  "https://news.hada.io/topic?id=39736",
+  "https://news.hada.io/topic?id=39735",
+  "https://news.hada.io/topic?id=39734",
+  "https://news.hada.io/topic?id=39733",
+  "https://news.hada.io/topic?id=39732",
+  "https://news.hada.io/topic?id=39731",
+  "https://news.hada.io/topic?id=39730",
   "https://news.hada.io/topic?id=39729",
   "https://news.hada.io/topic?id=39728",
   "https://news.hada.io/topic?id=39726",
@@ -789,6 +798,7 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51",
   "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
   "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
   "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
@@ -892,6 +902,7 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148250",
   "https://www.boannews.com/news/articleView.html?idxno=148249",
   "https://www.boannews.com/news/articleView.html?idxno=148248",
   "https://www.boannews.com/news/articleView.html?idxno=148247",
@@ -3026,6 +3037,20 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210513",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210512",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210511",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210510",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210509",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210508",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210507",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210506",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210505",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210504",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210503",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210502",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210501",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210500",
   "https://www.dailysecu.com/news/articleView.html?idxno=210499",
   "https://www.dailysecu.com/news/articleView.html?idxno=210498",
   "https://www.dailysecu.com/news/articleView.html?idxno=210497",
