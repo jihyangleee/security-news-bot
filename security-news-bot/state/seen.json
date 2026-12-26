@@ -24,8 +24,8 @@
   "https://asec.ahnlab.com/96685",
   "https://asec.ahnlab.com/96689",
   "https://asec.ahnlab.com/96697",
-  "https://asec.ahnlab.com/96623",
   "https://asec.ahnlab.com/96614",
+  "https://asec.ahnlab.com/96623",
   "https://asec.ahnlab.com/96579",
   "https://asec.ahnlab.com/96578",
   "https://asec.ahnlab.com/96572",
@@ -231,6 +231,15 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39749",
+  "https://news.hada.io/topic?id=39748",
+  "https://news.hada.io/topic?id=39747",
+  "https://news.hada.io/topic?id=39746",
+  "https://news.hada.io/topic?id=39745",
+  "https://news.hada.io/topic?id=39744",
+  "https://news.hada.io/topic?id=39743",
+  "https://news.hada.io/topic?id=39741",
+  "https://news.hada.io/topic?id=39740",
   "https://news.hada.io/topic?id=39738",
   "https://news.hada.io/topic?id=39736",
   "https://news.hada.io/topic?id=39735",
@@ -798,6 +807,8 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+  "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
   "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51",
   "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
   "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
