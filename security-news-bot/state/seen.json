@@ -24,8 +24,8 @@
   "https://asec.ahnlab.com/96685",
   "https://asec.ahnlab.com/96689",
   "https://asec.ahnlab.com/96697",
-  "https://asec.ahnlab.com/96623",
   "https://asec.ahnlab.com/96614",
+  "https://asec.ahnlab.com/96623",
   "https://asec.ahnlab.com/96579",
   "https://asec.ahnlab.com/96578",
   "https://asec.ahnlab.com/96572",
@@ -43,6 +43,7 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
   "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
   "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
   "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
@@ -229,6 +230,18 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39729",
+  "https://news.hada.io/topic?id=39728",
+  "https://news.hada.io/topic?id=39726",
+  "https://news.hada.io/topic?id=39725",
+  "https://news.hada.io/topic?id=39724",
+  "https://news.hada.io/topic?id=39723",
+  "https://news.hada.io/topic?id=39722",
+  "https://news.hada.io/topic?id=39720",
+  "https://news.hada.io/topic?id=39719",
+  "https://news.hada.io/topic?id=39718",
+  "https://news.hada.io/topic?id=39717",
+  "https://news.hada.io/topic?id=39716",
   "https://news.hada.io/topic?id=39715",
   "https://news.hada.io/topic?id=39714",
   "https://news.hada.io/topic?id=39713",
@@ -879,6 +892,8 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148249",
+  "https://www.boannews.com/news/articleView.html?idxno=148248",
   "https://www.boannews.com/news/articleView.html?idxno=148247",
   "https://www.boannews.com/news/articleView.html?idxno=148246",
   "https://www.boannews.com/news/articleView.html?idxno=148166",
@@ -3011,6 +3026,9 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210499",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210498",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210497",
   "https://www.dailysecu.com/news/articleView.html?idxno=210496",
   "https://www.dailysecu.com/news/articleView.html?idxno=210495",
   "https://www.dailysecu.com/news/articleView.html?idxno=210494",
