@@ -24,8 +24,8 @@
   "https://asec.ahnlab.com/96685",
   "https://asec.ahnlab.com/96689",
   "https://asec.ahnlab.com/96697",
-  "https://asec.ahnlab.com/96623",
   "https://asec.ahnlab.com/96614",
+  "https://asec.ahnlab.com/96623",
   "https://asec.ahnlab.com/96579",
   "https://asec.ahnlab.com/96578",
   "https://asec.ahnlab.com/96572",
@@ -231,6 +231,18 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39808",
+  "https://news.hada.io/topic?id=39807",
+  "https://news.hada.io/topic?id=39806",
+  "https://news.hada.io/topic?id=39805",
+  "https://news.hada.io/topic?id=39804",
+  "https://news.hada.io/topic?id=39803",
+  "https://news.hada.io/topic?id=39802",
+  "https://news.hada.io/topic?id=39801",
+  "https://news.hada.io/topic?id=39799",
+  "https://news.hada.io/topic?id=39798",
+  "https://news.hada.io/topic?id=39797",
+  "https://news.hada.io/topic?id=39796",
   "https://news.hada.io/topic?id=39795",
   "https://news.hada.io/topic?id=39794",
   "https://news.hada.io/topic?id=39793",
@@ -846,6 +858,7 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
   "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
   "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
   "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
@@ -3096,6 +3109,7 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210532",
   "https://www.dailysecu.com/news/articleView.html?idxno=210531",
   "https://www.dailysecu.com/news/articleView.html?idxno=210530",
   "https://www.dailysecu.com/news/articleView.html?idxno=210529",
