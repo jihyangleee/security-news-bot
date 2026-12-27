@@ -231,6 +231,12 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39761",
+  "https://news.hada.io/topic?id=39760",
+  "https://news.hada.io/topic?id=39759",
+  "https://news.hada.io/topic?id=39758",
+  "https://news.hada.io/topic?id=39757",
+  "https://news.hada.io/topic?id=39756",
   "https://news.hada.io/topic?id=39755",
   "https://news.hada.io/topic?id=39754",
   "https://news.hada.io/topic?id=39753",
@@ -919,6 +925,10 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148252",
+  "https://www.boannews.com/news/articleView.html?idxno=148251",
+  "https://www.boannews.com/news/articleView.html?idxno=148190",
+  "https://www.boannews.com/news/articleView.html?idxno=148216",
   "https://www.boannews.com/news/articleView.html?idxno=148250",
   "https://www.boannews.com/news/articleView.html?idxno=148249",
   "https://www.boannews.com/news/articleView.html?idxno=148248",
@@ -3054,6 +3064,10 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210518",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210517",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210516",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210515",
   "https://www.dailysecu.com/news/articleView.html?idxno=210513",
   "https://www.dailysecu.com/news/articleView.html?idxno=210512",
   "https://www.dailysecu.com/news/articleView.html?idxno=210511",
