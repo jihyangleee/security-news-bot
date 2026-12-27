@@ -24,8 +24,8 @@
   "https://asec.ahnlab.com/96685",
   "https://asec.ahnlab.com/96689",
   "https://asec.ahnlab.com/96697",
-  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96623",
+  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96579",
   "https://asec.ahnlab.com/96578",
   "https://asec.ahnlab.com/96572",
@@ -231,6 +231,16 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39795",
+  "https://news.hada.io/topic?id=39794",
+  "https://news.hada.io/topic?id=39793",
+  "https://news.hada.io/topic?id=39791",
+  "https://news.hada.io/topic?id=39790",
+  "https://news.hada.io/topic?id=39788",
+  "https://news.hada.io/topic?id=39785",
+  "https://news.hada.io/topic?id=39783",
+  "https://news.hada.io/topic?id=39782",
+  "https://news.hada.io/topic?id=39781",
   "https://news.hada.io/topic?id=39780",
   "https://news.hada.io/topic?id=39779",
   "https://news.hada.io/topic?id=39778",
@@ -836,6 +846,7 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
   "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
   "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
   "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51",
@@ -942,6 +953,7 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148255",
   "https://www.boannews.com/news/articleView.html?idxno=148254",
   "https://www.boannews.com/news/articleView.html?idxno=148253",
   "https://www.boannews.com/news/articleView.html?idxno=148218",
@@ -3084,6 +3096,13 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210531",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210530",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210529",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210528",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210526",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210525",
   "https://www.dailysecu.com/news/articleView.html?idxno=210524",
   "https://www.dailysecu.com/news/articleView.html?idxno=210523",
   "https://www.dailysecu.com/news/articleView.html?idxno=210522",
