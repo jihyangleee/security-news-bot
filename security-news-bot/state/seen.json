@@ -2,6 +2,7 @@
  "https://asec.ahnlab.com/ko/feed/": [
   "https://asec.ahnlab.com/?p=97362",
   "https://asec.ahnlab.com/?p=97366",
+  "https://asec.ahnlab.com/?p=97357",
   "https://asec.ahnlab.com/97313",
   "https://asec.ahnlab.com/97276",
   "https://asec.ahnlab.com/97206",
@@ -26,8 +27,8 @@
   "https://asec.ahnlab.com/96685",
   "https://asec.ahnlab.com/96689",
   "https://asec.ahnlab.com/96697",
-  "https://asec.ahnlab.com/96623",
   "https://asec.ahnlab.com/96614",
+  "https://asec.ahnlab.com/96623",
   "https://asec.ahnlab.com/96579",
   "https://asec.ahnlab.com/96578",
   "https://asec.ahnlab.com/96572",
@@ -243,6 +244,26 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39910",
+  "https://news.hada.io/topic?id=39909",
+  "https://news.hada.io/topic?id=39904",
+  "https://news.hada.io/topic?id=39903",
+  "https://news.hada.io/topic?id=39902",
+  "https://news.hada.io/topic?id=39900",
+  "https://news.hada.io/topic?id=39899",
+  "https://news.hada.io/topic?id=39898",
+  "https://news.hada.io/topic?id=39897",
+  "https://news.hada.io/topic?id=39896",
+  "https://news.hada.io/topic?id=39895",
+  "https://news.hada.io/topic?id=39894",
+  "https://news.hada.io/topic?id=39893",
+  "https://news.hada.io/topic?id=39892",
+  "https://news.hada.io/topic?id=39891",
+  "https://news.hada.io/topic?id=39890",
+  "https://news.hada.io/topic?id=39889",
+  "https://news.hada.io/topic?id=39888",
+  "https://news.hada.io/topic?id=39887",
+  "https://news.hada.io/topic?id=39886",
   "https://news.hada.io/topic?id=39884",
   "https://news.hada.io/topic?id=39883",
   "https://news.hada.io/topic?id=39882",
@@ -926,6 +947,9 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
+  "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage",
+  "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
   "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
   "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january",
@@ -1039,6 +1063,14 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148307",
+  "https://www.boannews.com/news/articleView.html?idxno=148301",
+  "https://www.boannews.com/news/articleView.html?idxno=148158",
+  "https://www.boannews.com/news/articleView.html?idxno=148306",
+  "https://www.boannews.com/news/articleView.html?idxno=148290",
+  "https://www.boannews.com/news/articleView.html?idxno=148299",
+  "https://www.boannews.com/news/articleView.html?idxno=148277",
+  "https://www.boannews.com/news/articleView.html?idxno=148139",
   "https://www.boannews.com/news/articleView.html?idxno=148286",
   "https://www.boannews.com/news/articleView.html?idxno=148292",
   "https://www.boannews.com/news/articleView.html?idxno=148287",
@@ -1341,6 +1373,9 @@
   "https://www.boannews.com/news/articleView.html?idxno=147950"
  ],
  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-155261",
+  "CVE-2026-152654",
+  "CVE-2026-139968",
   "CVE-2026-156442",
   "CVE-2026-156441",
   "CVE-2026-144980",
@@ -3210,6 +3245,11 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210580",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210579",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210578",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210577",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210575",
   "https://www.dailysecu.com/news/articleView.html?idxno=210574",
   "https://www.dailysecu.com/news/articleView.html?idxno=210573",
   "https://www.dailysecu.com/news/articleView.html?idxno=210571",
