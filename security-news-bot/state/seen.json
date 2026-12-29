@@ -27,8 +27,8 @@
   "https://asec.ahnlab.com/96685",
   "https://asec.ahnlab.com/96689",
   "https://asec.ahnlab.com/96697",
-  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96623",
+  "https://asec.ahnlab.com/96614",
   "https://asec.ahnlab.com/96579",
   "https://asec.ahnlab.com/96578",
   "https://asec.ahnlab.com/96572",
@@ -261,6 +261,13 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39965",
+  "https://news.hada.io/topic?id=39963",
+  "https://news.hada.io/topic?id=39962",
+  "https://news.hada.io/topic?id=39961",
+  "https://news.hada.io/topic?id=39960",
+  "https://news.hada.io/topic?id=39959",
+  "https://news.hada.io/topic?id=39958",
   "https://news.hada.io/topic?id=39957",
   "https://news.hada.io/topic?id=39955",
   "https://news.hada.io/topic?id=39954",
@@ -994,6 +1001,8 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
   "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
   "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
   "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users",
@@ -1456,6 +1465,10 @@
   "https://www.boannews.com/news/articleView.html?idxno=147950"
  ],
  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-52728",
+  "CVE-2026-161211",
+  "CVE-2026-149358",
+  "CVE-2020-15175",
   "CVE-2026-155261",
   "CVE-2026-152654",
   "CVE-2026-139968",
@@ -3328,6 +3341,7 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210593",
   "https://www.dailysecu.com/news/articleView.html?idxno=210592",
   "https://www.dailysecu.com/news/articleView.html?idxno=210591",
   "https://www.dailysecu.com/news/articleView.html?idxno=210590",
