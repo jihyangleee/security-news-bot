@@ -46,6 +46,13 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+  "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+  "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+  "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+  "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+  "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+  "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
   "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
   "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
   "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
@@ -254,6 +261,17 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=39957",
+  "https://news.hada.io/topic?id=39955",
+  "https://news.hada.io/topic?id=39954",
+  "https://news.hada.io/topic?id=39953",
+  "https://news.hada.io/topic?id=39952",
+  "https://news.hada.io/topic?id=39951",
+  "https://news.hada.io/topic?id=39949",
+  "https://news.hada.io/topic?id=39947",
+  "https://news.hada.io/topic?id=39945",
+  "https://news.hada.io/topic?id=39943",
+  "https://news.hada.io/topic?id=39941",
   "https://news.hada.io/topic?id=39938",
   "https://news.hada.io/topic?id=39937",
   "https://news.hada.io/topic?id=39936",
@@ -976,6 +994,11 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
+  "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+  "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users",
+  "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones",
   "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
   "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
   "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
@@ -3305,6 +3328,9 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210592",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210591",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210590",
   "https://www.dailysecu.com/news/articleView.html?idxno=210589",
   "https://www.dailysecu.com/news/articleView.html?idxno=210587",
   "https://www.dailysecu.com/news/articleView.html?idxno=210586",
