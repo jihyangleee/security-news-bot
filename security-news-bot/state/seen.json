@@ -49,6 +49,9 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+  "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+  "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
   "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
   "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
   "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
@@ -268,6 +271,23 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=40024",
+  "https://news.hada.io/topic?id=40023",
+  "https://news.hada.io/topic?id=40022",
+  "https://news.hada.io/topic?id=40021",
+  "https://news.hada.io/topic?id=40020",
+  "https://news.hada.io/topic?id=40019",
+  "https://news.hada.io/topic?id=40018",
+  "https://news.hada.io/topic?id=40017",
+  "https://news.hada.io/topic?id=40016",
+  "https://news.hada.io/topic?id=40015",
+  "https://news.hada.io/topic?id=40014",
+  "https://news.hada.io/topic?id=40013",
+  "https://news.hada.io/topic?id=40012",
+  "https://news.hada.io/topic?id=40011",
+  "https://news.hada.io/topic?id=40010",
+  "https://news.hada.io/topic?id=40007",
+  "https://news.hada.io/topic?id=40006",
   "https://news.hada.io/topic?id=40002",
   "https://news.hada.io/topic?id=40001",
   "https://news.hada.io/topic?id=40000",
@@ -1040,6 +1060,11 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data",
+  "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes",
+  "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
+  "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough",
+  "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
   "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
   "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
   "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
@@ -1533,6 +1558,14 @@
   "https://www.boannews.com/news/articleView.html?idxno=147950"
  ],
  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-94182",
+  "CVE-2026-160619",
+  "CVE-2026-160618",
+  "CVE-2026-160616",
+  "CVE-2026-149566",
+  "CVE-2026-13403",
+  "CVE-2026-107105",
+  "CVE-2026-107101",
   "CVE-2026-52728",
   "CVE-2026-161211",
   "CVE-2026-149358",
@@ -3409,6 +3442,8 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210610",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210609",
   "https://www.dailysecu.com/news/articleView.html?idxno=210608",
   "https://www.dailysecu.com/news/articleView.html?idxno=210607",
   "https://www.dailysecu.com/news/articleView.html?idxno=210606",
