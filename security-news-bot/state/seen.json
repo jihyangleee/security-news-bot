@@ -1,5 +1,8 @@
 {
  "https://asec.ahnlab.com/ko/feed/": [
+  "https://asec.ahnlab.com/?p=97440",
+  "https://asec.ahnlab.com/?p=97467",
+  "https://asec.ahnlab.com/?p=97436",
   "https://asec.ahnlab.com/?p=97362",
   "https://asec.ahnlab.com/?p=97366",
   "https://asec.ahnlab.com/?p=97357",
@@ -46,6 +49,8 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+  "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
   "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
   "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
   "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
@@ -245,6 +250,7 @@
   "http://www.kisa.or.kr/401/form?postSeq=3809"
  ],
  "https://kisa.or.kr/rss/402": [
+  "http://www.kisa.or.kr/402/form?postSeq=2673",
   "http://www.kisa.or.kr/402/form?postSeq=2672",
   "http://www.kisa.or.kr/402/form?postSeq=2671",
   "http://www.kisa.or.kr/402/form?postSeq=2670",
@@ -262,6 +268,24 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=40002",
+  "https://news.hada.io/topic?id=40001",
+  "https://news.hada.io/topic?id=40000",
+  "https://news.hada.io/topic?id=39999",
+  "https://news.hada.io/topic?id=39998",
+  "https://news.hada.io/topic?id=39997",
+  "https://news.hada.io/topic?id=39996",
+  "https://news.hada.io/topic?id=39995",
+  "https://news.hada.io/topic?id=39994",
+  "https://news.hada.io/topic?id=39992",
+  "https://news.hada.io/topic?id=39991",
+  "https://news.hada.io/topic?id=39990",
+  "https://news.hada.io/topic?id=39989",
+  "https://news.hada.io/topic?id=39988",
+  "https://news.hada.io/topic?id=39987",
+  "https://news.hada.io/topic?id=39985",
+  "https://news.hada.io/topic?id=39984",
+  "https://news.hada.io/topic?id=39983",
   "https://news.hada.io/topic?id=39981",
   "https://news.hada.io/topic?id=39980",
   "https://news.hada.io/topic?id=39979",
@@ -1016,6 +1040,8 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
+  "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
   "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
   "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
@@ -1141,6 +1167,20 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148369",
+  "https://www.boannews.com/news/articleView.html?idxno=148334",
+  "https://www.boannews.com/news/articleView.html?idxno=148368",
+  "https://www.boannews.com/news/articleView.html?idxno=148367",
+  "https://www.boannews.com/news/articleView.html?idxno=148366",
+  "https://www.boannews.com/news/articleView.html?idxno=148349",
+  "https://www.boannews.com/news/articleView.html?idxno=148356",
+  "https://www.boannews.com/news/articleView.html?idxno=148360",
+  "https://www.boannews.com/news/articleView.html?idxno=148350",
+  "https://www.boannews.com/news/articleView.html?idxno=148347",
+  "https://www.boannews.com/news/articleView.html?idxno=148363",
+  "https://www.boannews.com/news/articleView.html?idxno=148361",
+  "https://www.boannews.com/news/articleView.html?idxno=148359",
+  "https://www.boannews.com/news/articleView.html?idxno=148331",
   "https://www.boannews.com/news/articleView.html?idxno=148364",
   "https://www.boannews.com/news/articleView.html?idxno=148345",
   "https://www.boannews.com/news/articleView.html?idxno=148358",
@@ -1148,7 +1188,6 @@
   "https://www.boannews.com/news/articleView.html?idxno=148351",
   "https://www.boannews.com/news/articleView.html?idxno=148362",
   "https://www.boannews.com/news/articleView.html?idxno=148341",
-  "https://www.boannews.com/news/articleView.html?idxno=148357",
   "https://www.boannews.com/news/articleView.html?idxno=148344",
   "https://www.boannews.com/news/articleView.html?idxno=148342",
   "https://www.boannews.com/news/articleView.html?idxno=148282",
@@ -1178,6 +1217,7 @@
   "https://www.boannews.com/news/articleView.html?idxno=148314",
   "https://www.boannews.com/news/articleView.html?idxno=148308",
   "https://www.boannews.com/news/articleView.html?idxno=148303",
+  "https://www.boannews.com/news/articleView.html?idxno=148357",
   "https://www.boannews.com/news/articleView.html?idxno=148304",
   "https://www.boannews.com/news/articleView.html?idxno=148310",
   "https://www.boannews.com/news/articleView.html?idxno=148305",
@@ -3369,6 +3409,16 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210608",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210607",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210606",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210605",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210604",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210603",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210602",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210601",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210600",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210599",
   "https://www.dailysecu.com/news/articleView.html?idxno=210598",
   "https://www.dailysecu.com/news/articleView.html?idxno=210597",
   "https://www.dailysecu.com/news/articleView.html?idxno=210596",
