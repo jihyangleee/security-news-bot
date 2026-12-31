@@ -253,6 +253,7 @@
   "http://www.kisa.or.kr/401/form?postSeq=3809"
  ],
  "https://kisa.or.kr/rss/402": [
+  "http://www.kisa.or.kr/402/form?postSeq=2674",
   "http://www.kisa.or.kr/402/form?postSeq=2673",
   "http://www.kisa.or.kr/402/form?postSeq=2672",
   "http://www.kisa.or.kr/402/form?postSeq=2671",
@@ -271,6 +272,19 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=40038",
+  "https://news.hada.io/topic?id=40037",
+  "https://news.hada.io/topic?id=40036",
+  "https://news.hada.io/topic?id=40034",
+  "https://news.hada.io/topic?id=40033",
+  "https://news.hada.io/topic?id=40032",
+  "https://news.hada.io/topic?id=40031",
+  "https://news.hada.io/topic?id=40030",
+  "https://news.hada.io/topic?id=40029",
+  "https://news.hada.io/topic?id=40028",
+  "https://news.hada.io/topic?id=40027",
+  "https://news.hada.io/topic?id=40026",
+  "https://news.hada.io/topic?id=40025",
   "https://news.hada.io/topic?id=40024",
   "https://news.hada.io/topic?id=40023",
   "https://news.hada.io/topic?id=40022",
@@ -1060,6 +1074,7 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography",
   "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data",
   "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes",
   "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
@@ -3442,6 +3457,24 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210628",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210627",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210626",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210625",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210624",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210623",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210622",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210621",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210620",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210619",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210618",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210617",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210616",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210615",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210614",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210613",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210612",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210611",
   "https://www.dailysecu.com/news/articleView.html?idxno=210610",
   "https://www.dailysecu.com/news/articleView.html?idxno=210609",
   "https://www.dailysecu.com/news/articleView.html?idxno=210608",
