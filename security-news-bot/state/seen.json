@@ -49,6 +49,7 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
   "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
   "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
   "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
@@ -280,6 +281,22 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=40094",
+  "https://news.hada.io/topic?id=40093",
+  "https://news.hada.io/topic?id=40092",
+  "https://news.hada.io/topic?id=40091",
+  "https://news.hada.io/topic?id=40090",
+  "https://news.hada.io/topic?id=40089",
+  "https://news.hada.io/topic?id=40088",
+  "https://news.hada.io/topic?id=40087",
+  "https://news.hada.io/topic?id=40086",
+  "https://news.hada.io/topic?id=40085",
+  "https://news.hada.io/topic?id=40084",
+  "https://news.hada.io/topic?id=40083",
+  "https://news.hada.io/topic?id=40082",
+  "https://news.hada.io/topic?id=40081",
+  "https://news.hada.io/topic?id=40080",
+  "https://news.hada.io/topic?id=40079",
   "https://news.hada.io/topic?id=40077",
   "https://news.hada.io/topic?id=40076",
   "https://news.hada.io/topic?id=40075",
@@ -1112,6 +1129,9 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
+  "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+  "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
   "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
   "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
   "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography",
@@ -1623,6 +1643,7 @@
   "https://www.boannews.com/news/articleView.html?idxno=147950"
  ],
  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-160777",
   "CVE-2026-94182",
   "CVE-2026-160619",
   "CVE-2026-160618",
