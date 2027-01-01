@@ -49,6 +49,7 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
   "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
   "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
   "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
@@ -281,6 +282,26 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=40115",
+  "https://news.hada.io/topic?id=40114",
+  "https://news.hada.io/topic?id=40113",
+  "https://news.hada.io/topic?id=40112",
+  "https://news.hada.io/topic?id=40111",
+  "https://news.hada.io/topic?id=40110",
+  "https://news.hada.io/topic?id=40109",
+  "https://news.hada.io/topic?id=40108",
+  "https://news.hada.io/topic?id=40107",
+  "https://news.hada.io/topic?id=40106",
+  "https://news.hada.io/topic?id=40105",
+  "https://news.hada.io/topic?id=40104",
+  "https://news.hada.io/topic?id=40103",
+  "https://news.hada.io/topic?id=40102",
+  "https://news.hada.io/topic?id=40101",
+  "https://news.hada.io/topic?id=40100",
+  "https://news.hada.io/topic?id=40099",
+  "https://news.hada.io/topic?id=40098",
+  "https://news.hada.io/topic?id=40097",
+  "https://news.hada.io/topic?id=40096",
   "https://news.hada.io/topic?id=40094",
   "https://news.hada.io/topic?id=40093",
   "https://news.hada.io/topic?id=40092",
@@ -1267,6 +1288,11 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148384",
+  "https://www.boannews.com/news/articleView.html?idxno=148372",
+  "https://www.boannews.com/news/articleView.html?idxno=148371",
+  "https://www.boannews.com/news/articleView.html?idxno=148379",
+  "https://www.boannews.com/news/articleView.html?idxno=148353",
   "https://www.boannews.com/news/articleView.html?idxno=148383",
   "https://www.boannews.com/news/articleView.html?idxno=148382",
   "https://www.boannews.com/news/articleView.html?idxno=148381",
@@ -3528,6 +3554,15 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210647",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210646",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210645",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210644",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210643",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210642",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210641",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210640",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210639",
   "https://www.dailysecu.com/news/articleView.html?idxno=210638",
   "https://www.dailysecu.com/news/articleView.html?idxno=210636",
   "https://www.dailysecu.com/news/articleView.html?idxno=210635",
