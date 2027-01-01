@@ -49,6 +49,9 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+  "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+  "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
   "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
   "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
   "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
@@ -285,6 +288,23 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=40151",
+  "https://news.hada.io/topic?id=40150",
+  "https://news.hada.io/topic?id=40149",
+  "https://news.hada.io/topic?id=40148",
+  "https://news.hada.io/topic?id=40147",
+  "https://news.hada.io/topic?id=40146",
+  "https://news.hada.io/topic?id=40145",
+  "https://news.hada.io/topic?id=40144",
+  "https://news.hada.io/topic?id=40142",
+  "https://news.hada.io/topic?id=40141",
+  "https://news.hada.io/topic?id=40140",
+  "https://news.hada.io/topic?id=40139",
+  "https://news.hada.io/topic?id=40138",
+  "https://news.hada.io/topic?id=40137",
+  "https://news.hada.io/topic?id=40136",
+  "https://news.hada.io/topic?id=40134",
+  "https://news.hada.io/topic?id=40133",
   "https://news.hada.io/topic?id=40130",
   "https://news.hada.io/topic?id=40128",
   "https://news.hada.io/topic?id=40126",
@@ -1162,6 +1182,7 @@
   "https://news.hada.io/topic?id=38957"
  ],
  "https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
   "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
   "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
   "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
@@ -3570,6 +3591,7 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210655",
   "https://www.dailysecu.com/news/articleView.html?idxno=210654",
   "https://www.dailysecu.com/news/articleView.html?idxno=210653",
   "https://www.dailysecu.com/news/articleView.html?idxno=210652",
