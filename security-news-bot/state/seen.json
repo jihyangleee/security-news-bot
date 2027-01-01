@@ -49,6 +49,9 @@
   "https://asec.ahnlab.com/96150"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+  "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
   "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
   "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
   "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
@@ -282,6 +285,15 @@
   "http://www.kisa.or.kr/402/form?postSeq=2658"
  ],
  "https://news.hada.io/rss/news": [
+  "https://news.hada.io/topic?id=40130",
+  "https://news.hada.io/topic?id=40128",
+  "https://news.hada.io/topic?id=40126",
+  "https://news.hada.io/topic?id=40124",
+  "https://news.hada.io/topic?id=40123",
+  "https://news.hada.io/topic?id=40120",
+  "https://news.hada.io/topic?id=40118",
+  "https://news.hada.io/topic?id=40117",
+  "https://news.hada.io/topic?id=40116",
   "https://news.hada.io/topic?id=40115",
   "https://news.hada.io/topic?id=40114",
   "https://news.hada.io/topic?id=40113",
@@ -1288,6 +1300,10 @@
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw"
  ],
  "https://www.boannews.com/rss/allArticle.xml": [
+  "https://www.boannews.com/news/articleView.html?idxno=148385",
+  "https://www.boannews.com/news/articleView.html?idxno=148365",
+  "https://www.boannews.com/news/articleView.html?idxno=148374",
+  "https://www.boannews.com/news/articleView.html?idxno=148373",
   "https://www.boannews.com/news/articleView.html?idxno=148384",
   "https://www.boannews.com/news/articleView.html?idxno=148372",
   "https://www.boannews.com/news/articleView.html?idxno=148371",
@@ -3554,6 +3570,13 @@
   "CVE-2010-5326"
  ],
  "https://www.dailysecu.com/rss/allArticle.xml": [
+  "https://www.dailysecu.com/news/articleView.html?idxno=210654",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210653",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210652",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210651",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210650",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210649",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210648",
   "https://www.dailysecu.com/news/articleView.html?idxno=210647",
   "https://www.dailysecu.com/news/articleView.html?idxno=210646",
   "https://www.dailysecu.com/news/articleView.html?idxno=210645",
